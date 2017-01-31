@@ -9,3 +9,5 @@ Enjoy.
 ### Ideas:
 
 Mutant self-proclaimed gods made manifest. A handful of those would be immensely interesting.
+
+- The god of knowledge. An eldritch bipedal abomination. He(?) was present at the end, and will exist for long afterwards. "Trades" difficult to get blueprints in exchange for people. Allows you to "deposit" people to make later purchases. A strange lumbering carnivore that's established a simple strategy: life is simpler when your prey does your work for you. Feathered. Enormous. A deep, sonorous voice like an echo from the abyss and eyes that glow radium green. 
